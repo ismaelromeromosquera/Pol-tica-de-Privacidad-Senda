@@ -1,26 +1,30 @@
-# Pol-tica-de-Privacidad-Senda
-Política de Privacidad — Senda
+# Política de Privacidad — Senda (DivergentApps)
 
-1. Datos que recopilamos
-Cuenta (Google Sign-In / Firebase Authentication): nombre visible, correo electrónico e identificador de usuario para sincronizar tu espacio de forma privada.
-Datos de bienestar y organización (Cloud Firestore): perfil neurodivergente (preferencias sensoriales, estilo de humor y comunicación), estado diario (energía, carga sensorial, hidratación), tareas, recordatorios y registros sensoriales. Si envías sugerencias desde el buzón de feedback, se guarda tu mensaje y valoración.
-Voz, Cámara e IA (Firebase AI Logic / Gemini): el micrófono se usa solo cuando activas la conversación por voz y la cámara solo en la Lupa Periférica. Las imágenes o consultas solo se envían al modelo de IA cuando tú solicitas una respuesta o lectura en voz alta, y no se usan para publicidad.
-Calendario y Google Health Connect (opcionales): solo si das permiso explícito, Senda lee o escribe eventos en tu calendario y datos de pasos, sueño, ejercicio e hidratación en Health Connect para adaptar tus recordatorios sin rachas punitivas. El uso de datos de Health Connect cumple estrictamente la Política de Uso Limitado de Google Play y nunca se venden ni se usan para anuncios.
-Suscripciones: gestionadas íntegramente por Google Play Billing. Senda nunca accede a tus datos bancarios ni de tarjeta.
-2. Seguridad y no compartición
-Todos los datos viajan cifrados (HTTPS/TLS) y son privados de tu cuenta. No vendemos tus datos ni mostramos publicidad de terceros.
-3. Eliminación de cuenta y datos
-Puedes solicitar el borrado completo de tu cuenta y todos tus registros escribiendo a ismaelromeromosquera@gmail.com desde el correo asociado a tu cuenta (plazo máximo: 7 días).
+Documentación legal pública para la aplicación Android **Senda** (`com.aistudio.sendand.kvtqzm`), desarrollada por **DivergentApps** (Ismael Alejandro Romero Mosquera).
 
+## Páginas públicas (GitHub Pages)
+- **Política de Privacidad / Privacy Policy:** https://ismaelromeromosquera.github.io/Pol-tica-de-Privacidad-Senda/
+- **Eliminación de cuenta y datos / Account & Data Deletion:** https://ismaelromeromosquera.github.io/Pol-tica-de-Privacidad-Senda/delete-account.html
 
+## Contacto / Contact
+- **Email:** ismaelromeromosquera@gmail.com
+- **Audiencia / Audience:** Adultos 18+ / Adults 18+
+- **Última actualización / Last updated:** 2026-12-30
 
-1. Data We Collect
-Account (Google Sign-In / Firebase Authentication): Display name, email address, and user identifier to privately sync your personal space.
-Well-being and Organization Data (Cloud Firestore): Neurodivergent profile (sensory preferences, humor style, and communication style), daily status (energy levels, sensory load, hydration), tasks, reminders, and sensory logs. If you submit suggestions via the feedback inbox, your message and rating are saved.
-Voice, Camera, and AI (Firebase AI Logic / Gemini): The microphone is used only when you initiate a voice conversation, and the camera is used only within the "Peripheral Magnifier" (Lupa Periférica) feature. Images or queries are sent to the AI ​​model only when you request a response or a text-to-speech reading; they are never used for advertising purposes.
-Calendar and Google Health Connect (Optional): Only with your explicit permission, Senda can read or write calendar events, as well as data regarding steps, sleep, exercise, and hydration via Health Connect, in order to tailor your reminders—without any punitive "streak" systems. The use of Health Connect data strictly complies with Google Play’s Limited Use Policy; such data is never sold or used for advertisements.
-Subscriptions: Managed entirely through Google Play Billing. Senda never accesses your banking or credit card information.
-2. Security and Data Privacy
-All data is encrypted during transmission (HTTPS/TLS) and remains private to your account. We do not sell your data, nor do we display third-party advertisements.
-3. Account and Data Deletion
-You may request the complete deletion of your account and all associated records by emailing ismaelromeromosquera@gmail.com from the email address linked to your account (processed within a maximum of 7 days).
+---
+
+### Resumen (ES)
+- **Cuenta (Google Sign-In / Firebase Authentication):** nombre visible, correo y UID para sincronizar tu espacio.
+- **Organización y bienestar (Cloud Firestore):** perfil neurodivergente, estados diarios, tareas, registros sensoriales, recordatorios y feedback sin datos de contacto públicos.
+- **Micrófono, cámara e IA (Firebase AI Logic / Gemini con App Check):** solo bajo acción del usuario; nunca para publicidad.
+- **Calendario y Health Connect (opcionales):** solo con permiso explícito. El uso de la información recibida desde Health Connect cumple estrictamente con la Política de Permisos de Health Connect de Google Play, incluidos los requisitos de Uso Limitado.
+- **Suscripciones (Senda Plus):** gestionadas por Google Play Billing.
+- **Eliminación:** desde la app (`Perfil → Eliminar cuenta y datos`) o escribiendo a `ismaelromeromosquera@gmail.com` (máximo 7 días).
+
+### Summary (EN)
+- **Account (Google Sign-In / Firebase Authentication):** display name, email, and UID to sync your private space.
+- **Organization & Wellbeing (Cloud Firestore):** neurodivergent profile, daily check-ins, tasks, sensory logs, reminders, and feedback without public contact details.
+- **Microphone, Camera & AI (Firebase AI Logic / Gemini with App Check):** user-initiated only; never used for advertising.
+- **Calendar & Health Connect (Optional):** explicit permission only. The use of information received from Health Connect will adhere to the Health Connect Permissions policy, including the Limited Use requirements.
+- **Subscriptions (Senda Plus):** processed via Google Play Billing.
+- **Deletion:** in-app (`Profile → Delete account & data`) or by emailing `ismaelromeromosquera@gmail.com` (within 7 days).

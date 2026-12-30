@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Eliminar cuenta y datos — Senda | DivergentApps</title>
+  <meta name="description" content="Instrucciones para solicitar la eliminación de tu cuenta y datos en la aplicación Senda (DivergentApps)." />
+  <style>
+    :root {
+      --bg: #f6f8f7;
+      --card: #ffffff;
+      --text: #1f2b27;
+      --muted: #4f615b;
+      --accent: #2c6e63;
+      --accent-soft: #e6f1ee;
+      --border: #d8e3df;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      font-size: 16px;
+    }
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 28px 18px 64px;
+    }
+    header, section.card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 24px;
+      margin-bottom: 20px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 1.7rem;
+      color: var(--accent);
+    }
+    h2 {
+      margin: 0 0 12px;
+      font-size: 1.32rem;
+      color: var(--accent);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 8px;
+    }
+    h3 { margin: 18px 0 8px; font-size: 1.06rem; }
+    .meta { color: var(--muted); font-size: 0.94rem; margin: 0; }
+    .nav { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
+    .nav a {
+      text-decoration: none;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-weight: 600;
+      padding: 7px 14px;
+      border-radius: 999px;
+      font-size: 0.92rem;
+    }
+    .nav a.secondary {
+      background: transparent;
+      border: 1px solid var(--border);
+      color: var(--text);
+    }
+    .box {
+      background: var(--accent-soft);
+      border-left: 4px solid var(--accent);
+      padding: 14px 16px;
+      border-radius: 8px;
+      margin: 14px 0;
+    }
+    ul, ol { padding-left: 22px; margin: 6px 0 14px; }
+    li { margin-bottom: 6px; }
+    code {
+      background: #edf2f0;
+      padding: 1px 6px;
+      border-radius: 5px;
+      font-size: 0.92em;
+    }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>Eliminación de cuenta y datos — Senda</h1>
+      <p class="meta">
+        <strong>Aplicación:</strong> Senda (<code>com.aistudio.sendand.kvtqzm</code>) ·
+        <strong>Desarrollador:</strong> DivergentApps (Ismael Alejandro Romero Mosquera)<br />
+        <strong>Soporte:</strong> <a href="mailto:ismaelromeromosquera@gmail.com">ismaelromeromosquera@gmail.com</a>
+      </p>
+      <nav class="nav" aria-label="Navegación">
+        <a href="#es">Español</a>
+        <a href="#en">English</a>
+        <a class="secondary" href="./index.html">← Política de Privacidad / Privacy Policy</a>
+      </nav>
+    </header>
+
+    <section id="es" class="card" lang="es">
+      <h2>Español — Cómo eliminar tu cuenta y tus datos</h2>
+      <p>
+        En <strong>Senda</strong> (desarrollada por <strong>DivergentApps</strong>) tienes control total sobre tu información.
+        Puedes solicitar la eliminación permanente de tu cuenta y todos los datos asociados mediante cualquiera de estas dos opciones:
+      </p>
+
+      <h3>Opción 1: Desde dentro de la aplicación (borrado inmediato)</h3>
+      <ol>
+        <li>Abre <strong>Senda</strong> e inicia sesión con tu cuenta de Google.</li>
+        <li>Entra en tu <strong>Perfil</strong>.</li>
+        <li>Pulsa <strong>Eliminar cuenta y datos</strong> y confirma la acción.</li>
+        <li>Por seguridad, si tu sesión lleva mucho tiempo abierta, Firebase puede pedirte cerrar sesión y volver a entrar con Google para confirmar la eliminación.</li>
+      </ol>
+
+      <h3>Opción 2: Por correo electrónico (si no puedes acceder a la app)</h3>
+      <div class="box">
+        Envía un correo desde la misma cuenta de Google asociada a Senda a:<br />
+        <strong><a href="mailto:ismaelromeromosquera@gmail.com?subject=Eliminar%20cuenta%20Senda">ismaelromeromosquera@gmail.com</a></strong><br />
+        <strong>Asunto:</strong> <code>Eliminar cuenta Senda</code><br />
+        <strong>Plazo máximo de tramitación:</strong> 7 días naturales (te confirmaremos por correo cuando haya finalizado).
+      </div>
+
+      <h3>¿Qué datos se eliminan?</h3>
+      <ul>
+        <li>Tu cuenta de <strong>Firebase Authentication</strong> (correo electrónico, nombre visible y UID).</li>
+        <li>Tu perfil neurodivergente y preferencias de <strong>Cloud Firestore</strong> (<code>users/{uid}</code>).</li>
+        <li>Todos tus <strong>estados diarios</strong> (energía, carga sensorial, foco, hidratación y autocuidado).</li>
+        <li>Todas tus <strong>tareas y micro-pasos</strong>.</li>
+        <li>Todos tus <strong>registros sensoriales</strong> y <strong>recordatorios</strong>.</li>
+        <li>Cualquier sugerencia o reporte abierto en el buzón de <strong>feedback</strong> vinculado a tu cuenta.</li>
+      </ul>
+
+      <h3>Conservación y suscripciones</h3>
+      <p>
+        No conservamos copias de tus datos personales tras completar la eliminación.
+        <strong>Importante:</strong> si tienes una suscripción activa de <em>Senda Plus</em>, recuerda cancelarla
+        directamente desde <strong>Google Play Store → Pagos y suscripciones → Suscripciones</strong>.
+        Google Play puede conservar por obligación legal o fiscal el historial de facturación gestionado por Google.
+      </p>
+    </section>
+
+    <section id="en" class="card" lang="en">
+      <h2>English — How to Delete Your Account and Data</h2>
+      <p>
+        With <strong>Senda</strong> (developed by <strong>DivergentApps</strong>), you remain in full control of your data.
+        You can permanently delete your account and all associated records using either of the two options below:
+      </p>
+
+      <h3>Option 1: In-App Deletion (Immediate)</h3>
+      <ol>
+        <li>Open <strong>Senda</strong> and sign in with your Google account.</li>
+        <li>Open your <strong>Profile</strong>.</li>
+        <li>Tap <strong>Delete account &amp; data</strong> and confirm.</li>
+        <li>For security, if your session is old, Firebase may ask you to sign out and sign back in with Google before completing deletion.</li>
+      </ol>
+
+      <h3>Option 2: Email Request (If you cannot access the app)</h3>
+      <div class="box">
+        Send an email from the Google account linked to Senda to:<br />
+        <strong><a href="mailto:ismaelromeromosquera@gmail.com?subject=Delete%20Senda%20Account">ismaelromeromosquera@gmail.com</a></strong><br />
+        <strong>Subject:</strong> <code>Delete Senda Account</code><br />
+        <strong>Processing time:</strong> within 7 calendar days (we will confirm via email once completed).
+      </div>
+
+      <h3>What data is deleted?</h3>
+      <ul>
+        <li>Your <strong>Firebase Authentication</strong> account (email address, display name, and UID).</li>
+        <li>Your neurodivergent profile and preferences in <strong>Cloud Firestore</strong> (<code>users/{uid}</code>).</li>
+        <li>All <strong>daily check-ins</strong> (energy, sensory load, focus, hydration, and self-care).</li>
+        <li>All <strong>tasks and micro-steps</strong>.</li>
+        <li>All <strong>sensory logs</strong> and <strong>reminders</strong>.</li>
+        <li>Any open <strong>feedback</strong> or AI-report entries tied to your account.</li>
+      </ul>
+
+      <h3>Retention &amp; Subscriptions</h3>
+      <p>
+        No personal data is retained after deletion is completed.
+        <strong>Important:</strong> if you have an active <em>Senda Plus</em> subscription, please cancel it
+        directly in <strong>Google Play Store → Payments &amp; subscriptions → Subscriptions</strong>.
+        Google Play may retain billing records as required by tax or legal obligations managed by Google.
+      </p>
+    </section>
+
+    <footer>
+      © 2026 DivergentApps · Senda (<code>com.aistudio.sendand.kvtqzm</code>) · Cambridge, United Kingdom
+    </footer>
+  </main>
+</body>
+</html>
